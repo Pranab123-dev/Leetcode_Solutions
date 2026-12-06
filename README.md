@@ -7,11 +7,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0169-majority-element) |
 | [0977-squares-of-a-sorted-array](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0169-majority-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -30,5 +32,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0169-majority-element) |
 | [0977-squares-of-a-sorted-array](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0977-squares-of-a-sorted-array) |
+## Hash Table
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
