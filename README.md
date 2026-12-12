@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0069-sqrtx) |
 ## Recursion
