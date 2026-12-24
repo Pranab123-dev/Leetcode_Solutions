@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0069-sqrtx) |
+| [0227-basic-calculator-ii](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0227-basic-calculator-ii) |
 ## Recursion
 |  |
 | ------- |
@@ -90,11 +91,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0125-valid-palindrome) |
+| [0227-basic-calculator-ii](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0227-basic-calculator-ii) |
 | [0242-valid-anagram](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0242-valid-anagram) |
 ## Stack
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0020-valid-parentheses) |
+| [0227-basic-calculator-ii](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0227-basic-calculator-ii) |
 ## Bracket Sequences
 |  |
 | ------- |
