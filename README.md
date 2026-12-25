@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0013-roman-to-integer) |
+| [0043-multiply-strings](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0069-sqrtx) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0020-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0125-valid-palindrome) |
 | [0227-basic-calculator-ii](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0227-basic-calculator-ii) |
@@ -111,4 +113,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
+## Simulation
+|  |
+| ------- |
+| [0043-multiply-strings](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0043-multiply-strings) |
 <!---LeetCode Topics End-->
