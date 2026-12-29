@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0035-search-insert-position) |
+| [0036-valid-sudoku](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0036-valid-sudoku) |
 | [0053-maximum-subarray](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0088-merge-sorted-array) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0013-roman-to-integer) |
+| [0036-valid-sudoku](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0036-valid-sudoku) |
 | [0169-majority-element](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0242-valid-anagram) |
@@ -133,4 +135,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0268-missing-number) |
+## Matrix
+|  |
+| ------- |
+| [0036-valid-sudoku](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0036-valid-sudoku) |
 <!---LeetCode Topics End-->
