@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0977-squares-of-a-sorted-array](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -69,10 +70,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0349-intersection-of-two-arrays) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0169-majority-element) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -109,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0125-valid-palindrome) |
 | [0227-basic-calculator-ii](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0227-basic-calculator-ii) |
 | [0242-valid-anagram](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/0242-valid-anagram) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Pranab123-dev/Leetcode_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Stack
 |  |
 | ------- |
